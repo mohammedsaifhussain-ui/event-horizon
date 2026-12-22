@@ -1,0 +1,80 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVENT HORIZON // 4D</title>
+</head>
+<body>
+  <canvas id="webgl"></canvas>
+  <div id="cursor"></div>
+
+  <div id="hud" class="chrome">
+    <div class="title">EVENT HORIZON <span class="dim">// 4D SCHWARZSCHILD</span></div>
+    <div class="meta">
+      <span id="fps">-- FPS</span>
+      <span class="sep">·</span>
+      <span id="backend">LOCAL</span>
+      <span class="sep">·</span>
+      <span id="peers">1 PEER</span>
+      <span class="sep">·</span>
+      <span id="mem">RAM --</span>
+      <span class="sep">·</span>
+      <span id="shocks">0 PULSES</span>
+    </div>
+  </div>
+
+  <div id="topRight" class="chrome">
+    <div class="btnRow" id="palettes">
+      <button class="pill active" data-p="0">OBSIDIAN</button>
+      <button class="pill" data-p="1">EMBER</button>
+      <button class="pill" data-p="2">ABYSS</button>
+      <button class="pill" data-p="3">DUSK</button>
+    </div>
+    <div class="btnRow" id="polytopes">
+      <button class="pill active" data-poly="0">8-CELL</button>
+      <button class="pill" data-poly="1">16-CELL</button>
+      <button class="pill" data-poly="2">24-CELL</button>
+    </div>
+  </div>
+
+  <div id="camBar" class="chrome">
+    <button class="pill active" data-cam="0">1 HORIZON</button>
+    <button class="pill" data-cam="1">2 POLAR</button>
+    <button class="pill" data-cam="2">3 CAGE</button>
+    <button class="pill" data-cam="3">4 DRIFT</button>
+    <button class="pill" id="autoBtn">A AUTO</button>
+  </div>
+
+  <div id="dock" class="chrome">
+    <div class="row"><span>LENSING</span><input id="lensing" type="range" min="0.55" max="1.45" step="0.02" value="1.0" /></div>
+    <div class="row"><span>DISK FLOW</span><input id="diskSpeed" type="range" min="0" max="2.2" step="0.05" value="0.9" /></div>
+    <div class="row"><span>4D W-SPEED</span><input id="wSpeed" type="range" min="0" max="2.0" step="0.05" value="0.45" /></div>
+    <div class="row"><span>EXPOSURE</span><input id="exposure" type="range" min="0.55" max="1.25" step="0.02" value="0.92" /></div>
+    <div class="row">
+      <span>QUALITY</span>
+      <div class="seg">
+        <button class="qual" data-q="0">LOW</button>
+        <button class="qual active" data-q="1">MED</button>
+        <button class="qual" data-q="2">HIGH</button>
+      </div>
+    </div>
+    <div class="row">
+      <span>AUDIO</span>
+      <div class="seg">
+        <button class="aud active" data-a="off">OFF</button>
+        <button class="aud" data-a="synth">SYNTH</button>
+        <button class="aud" data-a="mic">MIC</button>
+      </div>
+    </div>
+    <div class="actionRow">
+      <button id="saveBtn">SAVE SYNC</button>
+      <button id="shotBtn">PNG</button>
+    </div>
+  </div>
+
+  <div id="hint" class="chrome">DRAG: ORBIT · CLICK: PULSE · 1-4: CAM · A: AUTO · Q: 4D · SPACE: PALETTE · H: HUD · P: PNG</div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
